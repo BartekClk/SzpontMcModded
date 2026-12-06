@@ -11,7 +11,7 @@
 
 <!-- MODS_START -->
 
-**Łącznie modów:** 132
+**Łącznie modów:** 134
 
 | Nazwa moda | Wersja pliku | Strona |
 | :--- | :--- | :---: |
@@ -85,6 +85,7 @@
 | [FTB Teams (NeoForge)](https://www.curseforge.com/projects/404468) | `ftb-teams-forge-2001.3.2.jar` | `both` |
 | [FTB XMod Compat](https://www.curseforge.com/projects/889915) | `ftb-xmod-compat-forge-2.1.3.jar` | `both` |
 | [Geckolib](https://modrinth.com/mod/8BmcQJ2H) | `geckolib-forge-1.20.1-4.8.4.jar` | `both` |
+| [GlitchCore](https://modrinth.com/mod/s3dmwKy5) | `GlitchCore-forge-1.20.1-0.0.1.1.jar` | `both` |
 | [Glodium](https://www.curseforge.com/projects/957920) | `Glodium-1.20-1.5-forge.jar` | `both` |
 | [GraveStone Mod](https://modrinth.com/mod/RYtXKJPr) | `gravestone-forge-1.20.1-1.0.35.jar` | `both` |
 | [GuideME](https://www.curseforge.com/projects/1173950) | `guideme-20.1.15.jar` | `both` |
@@ -131,6 +132,7 @@
 | [Resourceful Lib](https://www.curseforge.com/projects/570073) | `resourcefullib-forge-1.20.1-2.1.29.jar` | `both` |
 | [Ritchie's Projectile Library](https://modrinth.com/mod/B3pb093D) | `ritchiesprojectilelib-2.1.1+mc.1.20.1-forge.jar` | `both` |
 | [RyoamicLights](https://modrinth.com/mod/reCfnRvJ) | `RyoamicLights-forge-0.2.3+mc1.20.1.jar` | `client` |
+| [Serene Seasons](https://modrinth.com/mod/e0bNACJD) | `SereneSeasons-forge-1.20.1-9.1.0.3.jar` | `both` |
 | [Sky Villages [Forge]](https://www.curseforge.com/projects/545467) | `SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar` | `both` |
 | [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) | `sophisticatedbackpacks-1.20.1-3.26.19.2239.jar` | `both` |
 | [Sophisticated Core](https://modrinth.com/mod/nmoqTijg) | `sophisticatedcore-1.20.1-1.5.26.2457.jar` | `both` |
