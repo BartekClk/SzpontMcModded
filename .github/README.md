@@ -11,16 +11,18 @@
 
 <!-- MODS_START -->
 
-**Łącznie modów:** 117
+**Łącznie modów:** 132
 
 | Nazwa moda | Wersja pliku | Strona |
 | :--- | :--- | :---: |
 | [AdvancedAE](https://modrinth.com/mod/rxYaglEe) | `AdvancedAE-1.3.6-1.20.1.jar` | `both` |
+| [AEInfinityBooster](https://modrinth.com/mod/VQhDBNs8) | `aeinfinitybooster-forge-2.1.2+mc1.20.1.jar` | `both` |
 | [Amendments](https://modrinth.com/mod/6iTJugQR) | `amendments-1.20-2.2.6.jar` | `both` |
 | [Anvil Never Too Expensive](https://modrinth.com/mod/TEOa2X8B) | `AnvilNeverTooExpensive-1.20.1-1.1.jar` | `both` |
 | [AppleSkin](https://modrinth.com/mod/EsAfCjCV) | `appleskin-forge-mc1.20.1-2.5.1.jar` | `both` |
 | [Applied Energistics 2](https://www.curseforge.com/projects/223794) | `appliedenergistics2-forge-15.4.12.jar` | `both` |
 | [Architectury API](https://www.curseforge.com/projects/419699) | `architectury-9.2.14-forge.jar` | `both` |
+| [Armor Quick Swap](https://modrinth.com/mod/YxCEfYbF) | `ArmorQuickSwap-v8.0.0-1.20.1-Forge.jar` | `both` |
 | [Artifacts](https://www.curseforge.com/projects/312353) | `artifacts-forge-9.5.19.jar` | `both` |
 | [Athena](https://www.curseforge.com/projects/841890) | `athena-forge-1.20.1-3.1.2.jar` | `both` |
 | [Balm](https://modrinth.com/mod/MBAkmtvl) | `balm-forge-1.20.1-7.3.44.jar` | `client` |
@@ -38,6 +40,7 @@
 | [CraftTweaker](https://www.curseforge.com/projects/239197) | `CraftTweaker-forge-1.20.1-14.0.60.jar` | `both` |
 | [Create: Addon Startup Fix](https://www.curseforge.com/projects/1712365) | `Create-Addon-Startup-Fix-1.20.1-1.0.0.jar` | `both` |
 | [Create Big Cannons](https://modrinth.com/mod/GWp4jCJj) | `createbigcannons-5.11.4-mc.1.20.1-forge.jar` | `both` |
+| [Create: Bits 'n' Bobs](https://modrinth.com/mod/T8bvmqVZ) | `bits_n_bobs-0.0.41.jar` | `both` |
 | [Create: Connected](https://modrinth.com/mod/Vg5TIO6d) | `create_connected-1.2.3-mc1.20.1-all.jar` | `both` |
 | [Create Deco](https://modrinth.com/mod/sMvUb4Rb) | `createdeco-2.0.3-1.20.1-forge.jar` | `both` |
 | [Create: Diesel Generators](https://modrinth.com/mod/ZM3tt6p1) | `createdieselgenerators-1.20.1-1.3.12.jar` | `both` |
@@ -47,17 +50,22 @@
 | [Create Goggles (Create Plus)](https://www.curseforge.com/projects/377835) | `creategoggles-1.20.1-6.1.1-[FORGE].jar` | `both` |
 | [Create: The Factory Must Grow](https://www.curseforge.com/projects/693815) | `tfmg-1.0.2f.jar` | `both` |
 | [Create: New Age](https://modrinth.com/mod/FTeXqI9v) | `create-new-age-1.2.0+forge-mc1.20.1.jar` | `both` |
+| [Create: Radars](https://modrinth.com/mod/BLu2Yqfq) | `create_radar-0.4.6+mc1.20.1.jar` | `both` |
 | [Create: Steam 'n' Rails](https://modrinth.com/mod/ZzjhlDgM) | `Steam_Rails-1.7.3+forge-mc1.20.1.jar` | `both` |
+| [Create Stock Bridge](https://modrinth.com/mod/V7mbOBO4) | `createstockbridge-1.20-0.2.0.jar` | `both` |
 | [Create: Storage Drawers Compat](https://www.curseforge.com/projects/1626460) | `create-storage-drawers-compat-1.1.0.jar` | `both` |
 | [Create: Structures](https://modrinth.com/mod/IAnP4np7) | `create-structures-0.1.1-1.20.1-FORGE.jar` | `both` |
 | [Create Stuff 'N Additions](https://modrinth.com/mod/aq9qUUQG) | `create-stuff-additions1.20.1_v2.1.2.jar` | `both` |
 | [Create: Ultimate Factory](https://www.curseforge.com/projects/978125) | `create_ultimate_factory-2.2.4-forge-1.20.1.jar` | `both` |
+| [Create: Vibrant Vaults](https://modrinth.com/mod/hddN8ksR) | `create_vibrant_vaults-0.3.2.jar` | `both` |
 | [Create](https://modrinth.com/mod/LNytGWDc) | `create-1.20.1-6.0.8.jar` | `both` |
 | [Create Crafts & Additions](https://modrinth.com/mod/kU1G12Nn) | `createaddition-1.20.1-1.3.3.jar` | `both` |
 | [Curios API](https://www.curseforge.com/projects/309927) | `curios-forge-5.14.1+1.20.1.jar` | `both` |
 | [Deeper and Darker](https://modrinth.com/mod/fnAffV0n) | `deeperdarker-forge-1.20.1-1.3.3.jar` | `both` |
 | [Default Options](https://modrinth.com/mod/WEg59z5b) | `defaultoptions-forge-1.20.1-18.0.5.jar` | `client` |
+| [Diagonal Fences](https://modrinth.com/mod/IKARgflD) | `DiagonalFences-v8.1.5-1.20.1-Forge.jar` | `both` |
 | [Distant Horizons](https://modrinth.com/mod/uCdwusMi) | `DistantHorizons-3.3.3-1.20.1-fabric-forge.jar` | `client` |
+| [Distinct Potions](https://modrinth.com/mod/lX1xTFBZ) | `DistinguishedPotions-v8.0.2-1.20.1-Forge.jar` | `client` |
 | [Easy Piglins](https://modrinth.com/mod/l6n94pax) | `easy-piglins-forge-1.20.1-1.1.0.jar` | `both` |
 | [Easy Villagers](https://modrinth.com/mod/Kaov2qgi) | `easy-villagers-forge-1.20.1-1.1.39.jar` | `both` |
 | [Embeddium](https://modrinth.com/mod/sk9rgfiA) | `embeddium-0.3.31+mc1.20.1.jar` | `client` |
@@ -67,6 +75,7 @@
 | [Etched](https://www.curseforge.com/projects/491890) | `etched-3.0.4.jar` | `both` |
 | [ExtendedAE](https://www.curseforge.com/projects/892005) | `ExtendedAE-1.20-1.4.22-forge.jar` | `both` |
 | [ExtendedAE-Plus](https://modrinth.com/mod/xr109llC) | `extendedae_plus-1.6.4.jar` | `both` |
+| [Fast Item Frames](https://modrinth.com/mod/FsoeTIV0) | `FastItemFrames-v20.1.5-1.20.1-Forge.jar` | `both` |
 | [FastSuite](https://modrinth.com/mod/roccmqou) | `FastSuite-1.20.1-5.1.2.jar` | `both` |
 | [FerriteCore](https://modrinth.com/mod/uXXizFIs) | `ferritecore-6.0.1-forge.jar` | `both` |
 | [FTB Chunks (NeoForge)](https://www.curseforge.com/projects/314906) | `ftb-chunks-forge-2001.3.8.jar` | `both` |
@@ -90,6 +99,8 @@
 | [Just Zoom](https://modrinth.com/mod/iAiqcykM) | `justzoom_forge_3.1.0_MC_1.20.1.jar` | `client` |
 | [Konkrete](https://modrinth.com/mod/J81TRJWm) | `konkrete_forge_1.8.0_MC_1.20-1.20.1.jar` | `both` |
 | [Krypton Reno](https://modrinth.com/mod/JkxWVYwU) | `Krypton Reno-forge-1.20.1-26.1.1-1.20.1.jar` | `both` |
+| [Lava Boats](https://modrinth.com/mod/hZpGaYjV) | `lava-boats-1.6.0+1.20.1-forge.jar` | `both` |
+| [Leaves Be Gone](https://modrinth.com/mod/AVq17PqV) | `LeavesBeGone-v8.0.0-1.20.1-Forge.jar` | `both` |
 | [Library Ferret](https://modrinth.com/mod/DOB2l4oJ) | `libraryferret-forge-1.20.1-4.0.0.jar` | `both` |
 | [Lighty](https://modrinth.com/mod/yjvKidNM) | `lighty-forge-2.1.3+1.20.1.jar` | `client` |
 | [Lootr](https://modrinth.com/mod/EltpO5cN) | `lootr-forge-1.20-0.7.35.94.jar` | `both` |
@@ -100,9 +111,11 @@
 | [MES - Moog's End Structures](https://modrinth.com/mod/r4PuRGfV) | `MoogsEndStructures-universal-1.20-2.1.0.jar` | `both` |
 | [MezzConfig](https://modrinth.com/mod/7tEfOcA7) | `mezz_config-1.20.1-forge-0.7.1.jar` | `both` |
 | [MezzConfigGUI](https://modrinth.com/mod/BOHUKqOz) | `mezz_config_gui-1.20.1-forge-mc1.20.1-0.5.11.jar` | `both` |
+| [Mindful Darkness](https://modrinth.com/mod/pzCY6C3e) | `MindfulDarkness-v8.0.3-1.20.1-Forge.jar` | `client` |
 | [ModernFix](https://modrinth.com/mod/nmDcB62a) | `modernfix-forge-5.27.91+mc1.20.1.jar` | `both` |
 | [Moog's Structure Lib (moogs_structures)](https://modrinth.com/mod/1oUDhxuy) | `MoogsStructureLib-forge-1.20-3.4.2.jar` | `both` |
 | [Moonlight Lib](https://modrinth.com/mod/twkfQtEc) | `moonlight-1.20-2.16.38B-forge.jar` | `both` |
+| [More Red](https://modrinth.com/mod/UxYNfnfx) | `morered-1.20.1-4.0.0.4.jar` | `both` |
 | [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) | `MouseTweaks-forge-mc1.20.1-2.25.1.jar` | `client` |
 | [Not Enough Animations](https://modrinth.com/mod/MPCX6s5C) | `notenoughanimations-forge-1.12.7-mc1.20.1.jar` | `client` |
 | [ObsidianUI](https://modrinth.com/mod/E0L8mfJZ) | `ObsidianUI-forge-0.2.3+mc1.20.1.jar` | `client` |
@@ -111,7 +124,8 @@
 | [Overflowing Bars](https://www.curseforge.com/projects/852662) | `OverflowingBars-v8.0.1-1.20.1-Forge.jar` | `both` |
 | [Packet Fixer](https://modrinth.com/mod/c7m1mi73) | `packetfixer-3.3.2-1.18-1.20.4-merged.jar` | `both` |
 | [Placebo](https://modrinth.com/mod/tCkE8p2N) | `Placebo-1.20.1-8.6.3.jar` | `both` |
-| [Puzzles Lib](https://www.curseforge.com/projects/495476) | `PuzzlesLib-v8.1.36-1.20.1-Forge.jar` | `both` |
+| [Portable Hole](https://modrinth.com/mod/jckrUoUe) | `PortableHole-v8.0.0-1.20.1-Forge.jar` | `both` |
+| [Puzzles Lib](https://modrinth.com/mod/QAGBst4M) | `PuzzlesLib-v8.1.36-1.20.1-Forge.jar` | `both` |
 | [Quartz Blocks to Quartz](https://www.curseforge.com/projects/1463211) | `quartz_blocks_to_quartz-1.0.0-forge-1.20.1.jar` | `both` |
 | [Quests Additions (Forge)](https://www.curseforge.com/projects/580129) | `questsadditions-1.4.7.jar` | `both` |
 | [Resourceful Lib](https://www.curseforge.com/projects/570073) | `resourcefullib-forge-1.20.1-2.1.29.jar` | `both` |
@@ -132,6 +146,7 @@
 | [Tom's Trading Network](https://modrinth.com/mod/x5iQ3NM5) | `toms_trading_network-1.20-0.3.1.jar` | `both` |
 | [Tool Stats](https://modrinth.com/mod/vuGFx44e) | `ToolStats-Forge-1.20.1-16.0.10.jar` | `client` |
 | [Trash Cans](https://www.curseforge.com/projects/394535) | `trashcans-1.1.2-forge-mc1.20.4.jar` | `both` |
+| [Universal Bone Meal](https://modrinth.com/mod/66VIiT1y) | `UniversalBoneMeal-v8.0.1-1.20.1-Forge.jar` | `both` |
 <!-- MODS_END -->
 
 ---
