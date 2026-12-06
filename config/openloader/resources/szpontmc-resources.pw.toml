@@ -1,0 +1,8 @@
+name = "SzpontMC-Resources"
+filename = "SzpontMC.zip"
+side = "client"
+
+[download]
+url = "https://github.com/BartekClk/SzpontMC_Panorama/releases/download/V1.1.0/SzpontMC.zip"
+hash-format = "sha256"
+hash = "d4953cf07fb13732e93db76918224c2dd6a00b96dda7df40d1fe8480419416b8"

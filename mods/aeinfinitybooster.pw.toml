@@ -1,0 +1,13 @@
+name = "AEInfinityBooster"
+filename = "aeinfinitybooster-forge-2.1.2+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VQhDBNs8/versions/vBYlXz92/aeinfinitybooster-forge-2.1.2%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "52ef295ecce7f679b6e502e4abdfb7ca57465b7df2b44fbf63c1af35311dfd04bf5c201ce00bd30712fcca399b4bf7567aaa45f27dff27bf80f9a29920caddca"
+
+[update]
+[update.modrinth]
+mod-id = "VQhDBNs8"
+version = "vBYlXz92"

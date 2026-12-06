@@ -1,0 +1,13 @@
+name = "Lava Boats"
+filename = "lava-boats-1.6.0+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hZpGaYjV/versions/zvDn7lHj/lava-boats-1.6.0%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "1728359cc310a01f69b277646a02e21f0a8195b590d52e381174bd78689abde2af4a715bf09a3d7fb07219df621316bc932fd0f0c800d43757778ddc99b20285"
+
+[update]
+[update.modrinth]
+mod-id = "hZpGaYjV"
+version = "zvDn7lHj"

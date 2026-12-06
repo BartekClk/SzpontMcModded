@@ -49,8 +49,8 @@ file = "config/just_leveling-common.toml"
 hash = "626424a80695f044de1e7d11478b52f73d009fefda069e1bcc792c3ae39a1383"
 
 [[files]]
-file = "config/openloader/resources/szpontmc-panorama.pw.toml"
-hash = "2228d71537202ee2ee2d051d1f902ce5bda65939f4d6544268fe64dcc8686d59"
+file = "config/openloader/resources/szpontmc-resources.pw.toml"
+hash = "8671cc168220ab52afebd040bed3094596a8a5bd4abefb43d17274278d456133"
 metafile = true
 
 [[files]]
@@ -60,6 +60,11 @@ hash = "83dc798bf81b3eed727388c10a0a7393237217524d38e5292abcb3ec0e63b641"
 [[files]]
 file = "mods/advancedae.pw.toml"
 hash = "db568fdd5a09a74465ad321522723e143ead4cb6f1c03cd6ce3a5f8acba447e4"
+metafile = true
+
+[[files]]
+file = "mods/aeinfinitybooster.pw.toml"
+hash = "a8fcb213db8f94bf7a62ebc0fc9aefd0cb9719bbf6bd716d9d7de16cd0ff3819"
 metafile = true
 
 [[files]]
@@ -85,6 +90,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
+metafile = true
+
+[[files]]
+file = "mods/armor-quick-swap.pw.toml"
+hash = "7c1fb919363c3fe7c63a5565b24e65bd19819b35109f8f3ca014aaff2a60eecb"
 metafile = true
 
 [[files]]
@@ -173,6 +183,11 @@ hash = "c64e1f8850019986e1974adc68edfe7bbcedd3bd7ac2008df07ca32a41f4a574"
 metafile = true
 
 [[files]]
+file = "mods/create-bits-n-bobs.pw.toml"
+hash = "cd1d5a57c6fe6432043ceb6c4756f17d79477989658d7d3f18ab6ae82e8b918f"
+metafile = true
+
+[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "878bea7ee908c8eb9eda3035ed5a8ed53fa3d26328756777945aaa5527765c54"
 metafile = true
@@ -218,8 +233,18 @@ hash = "ecbf9855b5d321b4feb6a5c57d281a0b9b3ba339afb6939d88a68f13a0b3f506"
 metafile = true
 
 [[files]]
+file = "mods/create-radars.pw.toml"
+hash = "4676c3139d385b20863deaf99494c4024ea7b8215e7bf7d82bbc8b7e318bb509"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails.pw.toml"
 hash = "c13a9000148ee786906c815c6218fad32497e9b71853614d78a8ebff5077af76"
+metafile = true
+
+[[files]]
+file = "mods/create-stock-bridge.pw.toml"
+hash = "c15160ee4fd10777373c5c871898811f70a4679efeae52463ada5c6d37abafc3"
 metafile = true
 
 [[files]]
@@ -240,6 +265,11 @@ metafile = true
 [[files]]
 file = "mods/create-ultimate-factory.pw.toml"
 hash = "45bdcae9918c812cfc41fb0541676cfc723e07a18085b796b111e0bbaa572482"
+metafile = true
+
+[[files]]
+file = "mods/create-vibrant-vaults.pw.toml"
+hash = "78f51017dd60dab529f9564a4deb3e327dcf54965c87768c6c985d3253d0d008"
 metafile = true
 
 [[files]]
@@ -268,8 +298,18 @@ hash = "6311134242af3f639923e825caea40821c7e7ee7caadf4105234f5d7fa44ec8b"
 metafile = true
 
 [[files]]
+file = "mods/diagonal-fences.pw.toml"
+hash = "31bec9d75cc9e7e00e3b564c7ad5ff161840a7f5d2a6e39e6ba4672b15ed2040"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "b6d2215e49c74bf767c9fb5cd5104de159ce9e6417815ef5d921497f7525a06e"
+metafile = true
+
+[[files]]
+file = "mods/distinct-potions.pw.toml"
+hash = "45c393d06f5ada451064de9a3914c2ea995814d16edda40c4c35a83860e6920a"
 metafile = true
 
 [[files]]
@@ -315,6 +355,11 @@ metafile = true
 [[files]]
 file = "mods/extendedae-plus.pw.toml"
 hash = "24098e5d43b6bf093ce1dbdad43a1c8f4bbb0213d9584d5ec726ce6cf105a5e6"
+metafile = true
+
+[[files]]
+file = "mods/fast-item-frames.pw.toml"
+hash = "13688d053fea645191bb62d3ba6d2ad6e9e0a70bb15d9f9208279232178d5be6"
 metafile = true
 
 [[files]]
@@ -433,6 +478,16 @@ hash = "fda62419ea0d286061260ceb7dc1e27ea6ebdfc1ab6a01a588c5e9e2243a6200"
 metafile = true
 
 [[files]]
+file = "mods/lava-boats.pw.toml"
+hash = "3b5966dad5a12130584538bc9719da23c20eb32d773355aeaf826df986aa170b"
+metafile = true
+
+[[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "071ae7387afbd840ec0142a0a07c2edf31d28a0a43334ce1e0786eca4e9d715b"
+metafile = true
+
+[[files]]
 file = "mods/library-ferret.pw.toml"
 hash = "9e8dd3e6c43542e5edc72259a9be1d3815b87cc3baca9ea071b39c3f06dbb1fc"
 metafile = true
@@ -483,6 +538,11 @@ hash = "f7bb190361a5c8f8b4e86245cf35be399f400e8274efa9cc7b39de4942ee6a14"
 metafile = true
 
 [[files]]
+file = "mods/mindful-darkness.pw.toml"
+hash = "8c0b39fe7dcf2de0a30bc02f07e6c23d500790dc07853be246e057b97065febb"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "5f5ae83e022377bb87eaf4eef68adffb7958f682f74cd24427f303b6d2a123ce"
 metafile = true
@@ -495,6 +555,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "75e054a74743fc397cb7b1a0ce16d5456cb895a1f4c188e1278068577aa56739"
+metafile = true
+
+[[files]]
+file = "mods/more-red.pw.toml"
+hash = "ea4a8be0d3d889f0240a975a2ba25d8c39c29900fe47de950b667dd7f5c69a88"
 metafile = true
 
 [[files]]
@@ -538,8 +603,13 @@ hash = "969078b157cd783f7c38ac33407abc4f532c244c973d52810d559f02be06db90"
 metafile = true
 
 [[files]]
+file = "mods/portable-hole.pw.toml"
+hash = "16d1810adcc82ab8efa10c00ab1abc923f2be329b591ee66655032596b00e041"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
-hash = "940024d6bd348d64bccb44b4af0aca29d375f4842728e8394982754edd0b68d7"
+hash = "26569e19bf9fb02bf38c8870b65158912d2bc024a6d78af3647257c7f8fe50d1"
 metafile = true
 
 [[files]]
@@ -643,6 +713,11 @@ hash = "0d1be94a8a32cb70e361d4af6d7c6f2fc86cfbafbf7bd9ed402f6b178067890d"
 metafile = true
 
 [[files]]
+file = "mods/universal-bone-meal.pw.toml"
+hash = "388e7cabca90d61def6526c021ff1c222996378dad4a24a24518fccd2a8bdbcd"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
 hash = "6a489b37b949921beffb24adb91d6f572c4ee82668b7dc15b8aaedd767476aad"
 metafile = true
@@ -670,6 +745,10 @@ hash = "ab1368495a4aee03030f1bb3a4d4935c9f6297c1413de058df012ba9befd306d"
 [[files]]
 file = "scripts/wood_shortcuts.zs"
 hash = "b7d6d460739c74e570362a2f65d5f73af922c9c46c1a33a98afcac25e1bd4d8c"
+
+[[files]]
+file = "server-icon.png"
+hash = "5e97e1855e39a132f64cb2cab91fcaa9b6f68a527380336c82ae2c48eb3bd73e"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

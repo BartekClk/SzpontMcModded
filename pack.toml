@@ -1,12 +1,12 @@
 name = "Szpont Mc Modded"
 author = "Bartek Celak"
-version = "0.3.1"
+version = "0.4.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "af1afb30189c8e5e047bdadf8353823c28ecc3c4a9a83d5a4361886974571405"
+hash = "44d808fd45a07dfd00167d6d9d52779a9fdcda18ff7055898620f16f88599c5a"
 
 [versions]
 forge = "47.4.28"
