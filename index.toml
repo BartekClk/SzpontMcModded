@@ -58,6 +58,10 @@ file = "defaultconfigs/ftbchunks-world.snbt"
 hash = "83dc798bf81b3eed727388c10a0a7393237217524d38e5292abcb3ec0e63b641"
 
 [[files]]
+file = "icon.png"
+hash = "5e97e1855e39a132f64cb2cab91fcaa9b6f68a527380336c82ae2c48eb3bd73e"
+
+[[files]]
 file = "mods/advancedae.pw.toml"
 hash = "db568fdd5a09a74465ad321522723e143ead4cb6f1c03cd6ce3a5f8acba447e4"
 metafile = true
